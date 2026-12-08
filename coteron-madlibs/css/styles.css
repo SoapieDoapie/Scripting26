@@ -1,0 +1,186 @@
+
+/* PAGE BACKGROUND */
+body {
+    background:
+        linear-gradient(rgba(8, 9, 20, 0.82), rgba(8, 9, 20, 0.90)),
+        url("../images/galaxy.jpg") center center / cover fixed;
+    color: #eeeaf7;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.7;
+}
+
+h2 {
+    color: #e5c77b;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #d7b9f5;
+}
+
+/* HEADER */
+.hero {
+    background: linear-gradient(rgba(7, 8, 18, 0.35), rgba(7, 8, 18, 0.82));
+    border-bottom: 3px solid #d7b66b;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid rgba(229, 199, 123, 0.45);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.hero h1 {
+    font-family: "Creepster", cursive;
+    color: #f2d68b;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 14px #000;
+}
+
+.hero p {
+    color: #eeeaf7;
+}
+
+/* INSTRUCTIONS */
+.instructions-section,
+.form-section,
+.story-section,
+.reflection-section {
+    background: rgba(28, 27, 48, 0.94);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(173, 151, 205, 0.35);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+}
+
+.instructions-section {
+    border-left: 5px solid #d7b66b;
+}
+
+.instruction-highlight {
+    color: #e5c77b;
+    margin-top: 20px;
+}
+
+/* FORM */
+.form-group-heading {
+    color: #e5c77b;
+    border-bottom: 1px solid #51446b;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    color: #eeeaf7;
+    font-weight: 500;
+}
+
+.form-control {
+    background-color: #111321;
+    color: #fff;
+    border: 1px solid #70618a;
+}
+
+.form-control::placeholder {
+    color: #a69ab9;
+}
+
+.form-control:focus {
+    background-color: #17182a;
+    color: #fff;
+    border-color: #e5c77b;
+    box-shadow: 0 0 0 0.2rem rgba(229, 199, 123, 0.2);
+}
+
+.form-check-label {
+    color: #eeeaf7;
+}
+
+.form-check-input {
+    background-color: #111321;
+    border-color: #b9a6d0;
+}
+
+.form-check-input:checked {
+    background-color: #a47ac5;
+    border-color: #a47ac5;
+}
+
+/* BUTTON */
+.btn-primary {
+    background-color: #a47ac5;
+    border-color: #a47ac5;
+    color: #171525;
+    font-weight: 700;
+    padding: 12px 30px;
+}
+
+.btn-primary:hover {
+    background-color: #d7b66b;
+    border-color: #d7b66b;
+    color: #171525;
+}
+
+/* STORY OUTPUT */
+.story-box {
+    background:
+        linear-gradient(rgba(10, 11, 22, 0.86), rgba(10, 11, 22, 0.91)),
+        url("../images/midnight.jpg") center / cover;
+    border: 2px dashed #a47ac5;
+    border-radius: 12px;
+    padding: 30px;
+    min-height: 180px;
+    line-height: 2;
+}
+
+.story-box h3 {
+    color: #e5c77b;
+    font-family: "Creepster", cursive;
+    font-size: 2rem;
+    text-align: center;
+    margin: 18px 0;
+}
+
+.story-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* FOOTER */
+.footer {
+    background: rgba(8, 9, 18, 0.97);
+    color: #b9a9ca;
+    border-top: 3px solid #d7b66b;
+    font-size: 0.9rem;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+    body {
+        background-attachment: scroll;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .instructions-section,
+    .form-section,
+    .story-section,
+    .reflection-section {
+        padding: 20px;
+    }
+
+    .story-box {
+        padding: 20px;
+    }
+}
